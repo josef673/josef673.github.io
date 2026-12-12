@@ -1,8 +1,9 @@
-{
+[{
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
     "package_name": "com.josef673.calculator",
-    "sha256_cert_fingerprints": ["EF:E4:76:9C:43:AE:EB:A7:C6:ED:98:47:5C:CD:6F:7F:37:23:4A:40:CC:E1:9D:03:4E:1B:A0:B4:BB:CA:3C:81"]
+    "sha256_cert_fingerprints":
+["EF:E4:76:9C:43:AE:EB:A7:C6:ED:98:47:5C:CD:6F:7F:37:23:4A:40:CC:E1:9D:03:4E:1B:A0:B4:BB:CA:3C:81"]
   }
-}
+}]
